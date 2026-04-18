@@ -1,18 +1,29 @@
-# Placar Digital
+# 🏆 Placar Digital Flutter
 
-A new Flutter project.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Video%20Game.png" alt="Video Game" width="80" height="80" />
+</div>
 
-## Getting Started
+## 📝 Sobre o Projeto
+Este é um aplicativo de **Placar Digital** desenvolvido em Flutter. Ele permite contabilizar pontos para dois times (A e B), resetar a pontuação e navegar para uma segunda tela que exibe o resultado final da partida de forma dinâmica.
 
-This project is a starting point for a Flutter application.
+O projeto foi criado para praticar:
+- Gerenciamento de estado com `setState`.
+- Navegação entre telas com `Navigator`.
+- Passagem de lógica entre widgets e funções globais.
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Funcionalidades
+- **Controle de Pontos:** Botões individuais para adicionar pontos ao Time A e ao Time B.
+- **Reset:** Função para zerar os placares de ambos os times simultaneamente.
+- **Lógica de Vitória:** Na segunda tela, o app verifica automaticamente quem está vencendo ou se o jogo está empatado.
+- **Navegação:** Uso de botões de ação flutuante (FAB) para transição suave entre a tela de jogo e a tela de resultado.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🛠️ Tecnologias Utilizadas
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# placar
+## 📱 Como rodar a aplicação
+1. Certifique-se de ter o [Flutter SDK](https://docs.flutter.dev/get-started/install) instalado.
+2. Clone este repositório:
+   ```bash
+   git clone [https://github.com/isisbia/placar](https://github.com/isisbia/placar)

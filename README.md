@@ -1,9 +1,5 @@
 # 🏆 Placar Digital Flutter
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Video%20Game.png" alt="Video Game" width="80" height="80" />
-</div>
-
 ## 📝 Sobre o Projeto
 Este é um aplicativo de **Placar Digital** desenvolvido em Flutter. Ele permite contabilizar pontos para dois times (A e B), resetar a pontuação e navegar para uma segunda tela que exibe o resultado final da partida de forma dinâmica.
 
